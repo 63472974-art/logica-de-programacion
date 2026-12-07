@@ -12,3 +12,8 @@ print(list_2)
 my_list = [10, 8, 6, 4, 2]
 new_list = my_list[3:4]
 print(new_list)
+
+my_list = [10, 8, 6, 4, 2] # crea una lista con 5 elementos 
+new_list = my_list[:3]    # se crea una lista ,igualando a elementos  de lista my_list,los elementos se toman son desde el indice 0 hasta el indece 3 -1=2
+print(new_list)             # la salida de la consola sera 10,8,6
+
